@@ -12,5 +12,8 @@ After build the application you can run it by `Run.cmd`, then view the web site 
 ## Publish
 Just use `Publish.cmd` on windows or `Publish.sh` on Linux to publish the application or use the command line to publish.
 ```
-./src/ZKEACMS.WebHost/dotnet publish-zkeacms
+dotnet tool install -g ZKEACMS.Publisher
+```
+```
+./src/ZKEACMS.WebHost/publish-zkeacms
 ```
