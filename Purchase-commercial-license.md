@@ -29,7 +29,9 @@ And commercial use is allowed. After purchase the license, you can add custom br
 Not many limitation with the enterprise license, but must keep the source code private. Installations is not limited, number of developers is not limited.
 
 # Resources
-All plugins are included in the Enterprise Edition. After you have purchase the enterprise license, We will provide an account for you to download resources(Themes: http://www.zkea.net/zkeacms/theme, Section Templates: http://www.zkea.net/zkeacms/templates) on the website.
+All plugins are included in the Enterprise Edition. After you have purchase the enterprise license, We will provide an account for you to download resources on the website.
+* **Themes**: http://www.zkea.net/zkeacms/theme
+* **Section Templates**: http://www.zkea.net/zkeacms/templates) .
 
 So, if you purchase the multi tenant license, there will be three repositories available to you:
 1. Multi-tenant Edition: `git@gitee.com:seriawei/ZKEACMS.Colony.git`
