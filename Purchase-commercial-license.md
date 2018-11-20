@@ -3,6 +3,7 @@
 * Multi-tenant solution: **$1800.00USD**
 # Payment
 You can pay by PayPal: https://www.paypal.me/seriawei
+
 After you have completed the payment, we will send you an unique private SSH Key(Putty Key), then you can use this SSH Key to clone the code. 
  
 You can use this putty key to clone the repository or upgrade the code to latest version whenever you want if you keep the putty key private. 
