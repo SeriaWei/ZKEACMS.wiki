@@ -1,3 +1,15 @@
+# Why Enterprise Edition
+* Community Edition is under GNU General Public License v3.0, use commercial license to keep your source code private.
+* Enterprise Edition has a better user experience when you design the page.
+* Enterprise Edition is more powerful, better performance, multi-language support, edit style/picture/text/template online etc.
+
+The following videos will help you know the Enterprise Edition:
+* https://v.vuevideo.net/share/post/5481323210292563522
+* https://v.vuevideo.net/share/post/-639458500689997299
+* https://v.vuevideo.net/share/post/7761412908248591201
+* https://v.vuevideo.net/share/post/2774403749855987239
+* https://v.vuevideo.net/share/post/779279774519648270
+
 # Price
 * Enterprise Edition: **$1200.00USD**
 * Multi-tenant solution: **$1800.00USD**
@@ -16,7 +28,7 @@ And commercial use is allowed. After purchase the license, you can add custom br
 # Limitation 
 Not many limitation with the enterprise license, but must keep the source code private. Installations is not limited, number of developers is not limited.
 
-#Resources
+# Resources
 All plugins are included in the Enterprise Edition. After you have purchase the enterprise license, We will provide an account for you to download resources(Themes: http://www.zkea.net/zkeacms/theme, Section Templates: http://www.zkea.net/zkeacms/templates) on the website.
 
 So, if you purchase the multi tenant license, there will be three repositories available to you:
