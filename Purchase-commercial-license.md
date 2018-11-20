@@ -31,7 +31,7 @@ Not many limitation with the enterprise license, but must keep the source code p
 # Resources
 All plugins are included in the Enterprise Edition. After you have purchase the enterprise license, We will provide an account for you to download resources on the website.
 * **Themes**: http://www.zkea.net/zkeacms/theme
-* **Section Templates**: http://www.zkea.net/zkeacms/templates) .
+* **Section Templates**: http://www.zkea.net/zkeacms/templates
 
 So, if you purchase the multi tenant license, there will be three repositories available to you:
 1. Multi-tenant Edition: `git@gitee.com:seriawei/ZKEACMS.Colony.git`
