@@ -40,23 +40,33 @@ So, if you purchase the multi tenant license, there will be three repositories a
 
 # Clone Repository
 ### Windows
-Use TortoiseGit to clone the repositories with the putty key:
+Use `git bash` to clone the repostories with SSH private key:
+```
+$ ssh-agent bash
+```
+```
+$ ssh-add /e/{yourkey}
+```
+```
+$ git clone git@gitee.com:seriawei/ZKEACMS.Ultimate.git
+```
+Or use TortoiseGit to clone the repositories with the putty key:
 
-![](https://user-images.githubusercontent.com/6006218/48926366-55057d00-ef08-11e8-835d-1d16c7941985.png)
+![](https://user-images.githubusercontent.com/6006218/48926839-49b45080-ef0c-11e8-9b5a-9edd3b0a0719.png)
 
 ### Linux / macOS
 Change the file permission if need:
 ```
-chmod 600 {youkey}
+$ chmod 600 {yourkey}
 ```
 Linux like CentOS, Ubuntu etc. should use bash as agent
 ```
-ssh-agent bash
+$ ssh-agent bash
 ```
-Clone the repositories with the SSH private key:
+$ Clone the repositories with the SSH private key:
 ```
-ssh-add {youkey}
+$ ssh-add {yourkey}
 ```
 ```
-git clone git@gitee.com:seriawei/ZKEACMS.Ultimate.git
+$ git clone git@gitee.com:seriawei/ZKEACMS.Ultimate.git
 ```
