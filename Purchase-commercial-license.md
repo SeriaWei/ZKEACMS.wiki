@@ -37,3 +37,26 @@ So, if you purchase the multi tenant license, there will be three repositories a
 1. Multi-tenant Edition: `git@gitee.com:seriawei/ZKEACMS.Colony.git`
 2. Enterprise Edition: `git@gitee.com:seriawei/ZKEACMS.Ultimate.git`
 3. Sites templates: `git@gitee.com:seriawei/zkeacms-sites.git`
+
+# Clone Repository
+### Windows
+Use TortoiseGit to clone the repositories with the putty key:
+
+![](https://user-images.githubusercontent.com/6006218/48926366-55057d00-ef08-11e8-835d-1d16c7941985.png)
+
+### Linux / macOS
+Change the file permission if need:
+```
+chmod 600 {youkey}
+```
+Linux like CentOS, Ubuntu etc. should use bash as agent
+```
+ssh-agent bash
+```
+Clone the repositories with the SSH private key:
+```
+ssh-add {youkey}
+```
+```
+git clone git@gitee.com:seriawei/ZKEACMS.Ultimate.git
+```
