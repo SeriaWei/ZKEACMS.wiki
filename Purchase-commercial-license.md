@@ -10,11 +10,14 @@ The following videos will help you know the Enterprise Edition:
 * https://v.vuevideo.net/share/post/2774403749855987239
 * https://v.vuevideo.net/share/post/779279774519648270
 
-# Price
-* Enterprise Edition: **$1200.00USD**
-* Multi-tenant solution: **$1800.00USD**
-# Payment
-You can pay by PayPal: https://www.paypal.me/seriawei or contact us(seriawei@outlook.com) to get other payment methods.
+# Price / Purchase
+* Enterprise Edition: **$1200.00USD** [Buy Now](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=T2RNQZ5QPGUY6)
+* Multi-tenant solution: **$1800.00USD** [Buy Now](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=AX5EF9R9D9DAA)
+
+# Procedure
+You can contact us(seriawei@outlook.com) to get other payment methods, or pay with below link:
+
+https://www.paypal.me/seriawei
 
 After you have completed the payment, please send the 'receipt' to us(seriawei@outlook.com), it can help us to confirm the order. Then we will send you an unique private SSH Key(Putty Key), then you can use this SSH Key to clone the code. 
  
