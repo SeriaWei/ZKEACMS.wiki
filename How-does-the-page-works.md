@@ -1,4 +1,4 @@
-The front end pages are created by use. There is no real physical file in the application. But how do these pages work?
+The front end pages are created by user. There is no real physical file in the application. But how do these pages work?
 ## Route
 Routing plays a vital role in the solution. There a lot of routes in the solution, admin route, front end page route etc. The priority of front end page route is the lowest, and it is a “All Catch” route. It means that, all of the request that have not been handled by other routes, will be handled by front end page route. The request will goes into main action in PageController.
 
