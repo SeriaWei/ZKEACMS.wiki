@@ -19,3 +19,5 @@ There are two more attribute for different scenarios.
 
 ## Layout
 Front page layout: `/ZKEACMS.WebHost/Views/Shared/_Layout.cshtml`
+## Processing flow
+Request start `/index` -> Page exists? No -> 404 : Yes -> Get page layout, widgets, contents etc. -> Render widget contents with layout -> Request end.
