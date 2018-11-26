@@ -18,4 +18,4 @@ There are two more attribute for different scenarios.
 - `ViewPageAttribute`  Be use when view the history page.
 
 ## Layout
-Front page layout: /ZKEACMS.WebHost/Views/Shared/_Layout.cshtml
+Front page layout: `/ZKEACMS.WebHost/Views/Shared/_Layout.cshtml`
