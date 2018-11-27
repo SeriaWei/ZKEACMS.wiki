@@ -1,7 +1,11 @@
-Welcome to use ZKEACMS
-
 ## Database
-Use `Build.cmd` under `DataBase` folder to create the database. [Details](https://github.com/SeriaWei/ZKEACMS.Core/tree/master/DataBase)
+Use `Build.cmd` under `DataBase` folder to create the database if you are using **Microsoft SQL Server 2008+** 
+
+**MySql:** Use `Dump.sql` under `DataBase/MySql` folder to create datebase.
+
+**SQLite:** Database file under `DataBase/SQLite` folder.
+
+[More details](https://github.com/SeriaWei/ZKEACMS.Core/tree/master/DataBase)
 
 ## Build
 You can use Visual Studio 2017 15.3+ or Visual Studio Code to build the application. The `Build.cmd` can help you to build the application without IDE, but .Net Core SDK is required.
