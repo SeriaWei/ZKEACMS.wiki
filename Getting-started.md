@@ -17,6 +17,7 @@ Press `Ctrl + Shift + B` to build the solution.
 
 ## Run
 After build the application you can run it by `Run.cmd`, then view the web site by http://localhost:5000.
+
 Press `F5` or `Ctrl + F5` to debug/run the application in visual studio. Can use IIS Express or ZKEACMS.WebHost to host the application.
 
 ## Publish
