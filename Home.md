@@ -1,1 +1,1 @@
-Welcome to the ZKEACMS.Core wiki!
+Welcome to use ZKEACMS to build your web site.
