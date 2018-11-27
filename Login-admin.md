@@ -1,6 +1,6 @@
-# Admin / Back end
+## Admin / Back end
 log in admin with the url `/Account/Login` or visit `/admin` directly, application will redirect to sign in page if you have not log in.
-## Default Administrator Account
+#### Default Administrator Account
 Username
 ```
 admin
