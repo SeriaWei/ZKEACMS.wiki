@@ -15,10 +15,7 @@ The following videos will help you know the Enterprise Edition:
 * Multi-tenant solution: **$1999.00USD** [Buy Now](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=AX5EF9R9D9DAA)
 
 # Procedure
-You can contact us(seriawei@outlook.com) to get other payment methods, or pay with below link:
-
-https://www.paypal.me/seriawei
-
+You can contact us(seriawei@outlook.com) before placing the order. 
 After you have completed the payment, please send the 'receipt' to us(seriawei@outlook.com), it can help us to confirm the order. Then we will send you an unique private SSH Key(Putty Key), then you can use this SSH Key to clone the code. 
  
 You can use this putty key to clone the repository or upgrade the code to latest version whenever you want if you keep the putty key private. 
