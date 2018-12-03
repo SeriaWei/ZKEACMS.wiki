@@ -11,9 +11,12 @@ The following videos will help you know the Enterprise Edition:
 * https://v.vuevideo.net/share/post/779279774519648270
 
 # Price / Purchase
-* Enterprise Edition: **$1499.00USD** [Buy Now](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=T2RNQZ5QPGUY6)
-* Multi-tenant solution: **$1999.00USD** [Buy Now](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=AX5EF9R9D9DAA)
 
+| Edition | Price | Action |
+|:-------------|:-------------:|:------:|
+| Community | Free | |
+| Enterprise |    **$1499.00USD**   | [![](https://user-images.githubusercontent.com/6006218/49075632-1eb25f80-f272-11e8-8b12-20b9655fa88e.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=T2RNQZ5QPGUY6) |
+| Multi-tenant solution | **$1999.00USD** | [![](https://user-images.githubusercontent.com/6006218/49075632-1eb25f80-f272-11e8-8b12-20b9655fa88e.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=AX5EF9R9D9DAA) |
 # Procedure
 You can contact us(seriawei@outlook.com) before placing the order. 
 After you have completed the payment, please send the 'receipt' to us(seriawei@outlook.com), it can help us to confirm the order. Then we will send you an unique private SSH Key(Putty Key), then you can use this SSH Key to clone the code. 
