@@ -1,5 +1,5 @@
 ## Database
-Use `Build.cmd` under `DataBase` folder to create the database if you are using **Microsoft SQL Server 2008+** 
+Use `Build.cmd` under `DataBase` folder to create the database if you are using **Microsoft SQL Server 2012+** 
 
 **MySql:** Use `Dump.sql` under `DataBase/MySql` folder to create datebase.
 
