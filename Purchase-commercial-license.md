@@ -2,6 +2,7 @@
 * Community Edition is under GNU General Public License v3.0, use commercial license to keep your source code private.
 * Enterprise Edition has a better user experience when you design the page.
 * Enterprise Edition is more powerful, better performance, multi-language support, edit style/picture/text/template online etc.
+* Enterprise Edition is support `Theme Template`. You can add `Razor` views or `Fluid` views to the theme, so it can provide different HTML Structure by different theme.
 
 The following videos will help you know the Enterprise Edition:
 * https://v.vuevideo.net/share/post/5481323210292563522
