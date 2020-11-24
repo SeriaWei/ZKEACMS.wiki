@@ -17,7 +17,7 @@ The following videos will help you know the Enterprise Edition:
 |:-------------|:-------------:|:------:|
 | Community | Free | |
 | Enterprise |    **$1499.00USD**   | [![](https://user-images.githubusercontent.com/6006218/49075632-1eb25f80-f272-11e8-8b12-20b9655fa88e.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=T2RNQZ5QPGUY6) |
-| Multi-tenant solution | **$1999.00USD** | [![](https://user-images.githubusercontent.com/6006218/49075632-1eb25f80-f272-11e8-8b12-20b9655fa88e.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=AX5EF9R9D9DAA) |
+| Multi-tenant solution | **$2299.00USD** | [![](https://user-images.githubusercontent.com/6006218/49075632-1eb25f80-f272-11e8-8b12-20b9655fa88e.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3XLQE9T5WECPQ) |
 # Procedure
 You can contact us(seriawei@outlook.com) before placing the order. 
 After you have completed the payment, please send the 'receipt' to us(seriawei@outlook.com), it can help us to confirm the order. Then we will send you an unique private SSH Key(Putty Key), then you can use this SSH Key to clone the code. 
