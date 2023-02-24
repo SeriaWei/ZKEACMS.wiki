@@ -40,7 +40,6 @@ All plugins are included in the Enterprise Edition. After you have purchase the 
 So, if you purchase the multi tenant license, there will be three repositories available to you:
 1. Multi-tenant Edition: `git@gitee.com:seriawei/ZKEACMS.Colony.git`
 2. Enterprise Edition: `git@gitee.com:seriawei/ZKEACMS.Ultimate.git`
-3. Sites templates: `git@gitee.com:seriawei/zkeacms-sites.git`
 
 # Clone Repository
 ### Windows
