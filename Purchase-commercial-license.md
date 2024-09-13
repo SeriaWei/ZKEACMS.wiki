@@ -4,13 +4,6 @@
 * Enterprise Edition is more powerful, better performance, multi-language support, edit style/picture/text/template online etc.
 * Enterprise Edition is support `Theme Template`. You can add `Razor` views or `Fluid` views to the theme, so it can provide different HTML Structure by different theme.
 
-The following videos will help you know the Enterprise Edition:
-* https://v.vuevideo.net/share/post/5481323210292563522
-* https://v.vuevideo.net/share/post/-639458500689997299
-* https://v.vuevideo.net/share/post/7761412908248591201
-* https://v.vuevideo.net/share/post/2774403749855987239
-* https://v.vuevideo.net/share/post/779279774519648270
-
 # Price / Purchase
 
 | Edition | Price | Action |
